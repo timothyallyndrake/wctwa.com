@@ -26,7 +26,7 @@ Documentary photographs sit in the page content. They do not sit inside the titl
 5. Trial offer. `$40 / 2 weeks`, including uniform and belt.
 6. Footer.
 
-Master Kim is not on the homepage. He has his own page under Instructors.
+Master Kim is not on the homepage. His portrait and credentials are on Instructors.
 
 ## Inner pages
 
@@ -34,9 +34,9 @@ Every page other than the homepage opens with a plain navy title band across the
 
 Schedule, Programs, About, Instructors, Birthday Parties, Contact, and the start form all use this band.
 
-**About** places the opening words on the left and the photograph on the right from the medium viewport up. Below that width the photograph comes first.
+Where a page has one photograph or the contact map, the words sit on the left and the image on the right from the medium viewport up. Below that width the image comes first. About, the three program pages, Instructors, and Contact use this arrangement.
 
-**Program detail pages** (Kids, Tiny Tigers, Adults & Families) follow the story pattern with the photograph on the left from the medium viewport up, then a single reading column for the remaining sections and actions (`Reserve a class`, schedule text link).
+**Program detail pages** (Kids, Tiny Tigers, Adults & Families) then continue in one reading column, with `Reserve a class` and a link to the schedule.
 
 **Programs hub** reuses the homepage’s three program cards (photo, title, blurb, “View program”) in a catalog layout, with a trial signal button below the grid.
 
@@ -44,13 +44,13 @@ Schedule, Programs, About, Instructors, Birthday Parties, Contact, and the start
 
 **Birthday parties** are a reading column only — offer facts, no stock collage.
 
-**Contact** is address, phone, email, Facebook, a static map image, and directions / request buttons in a two-column layout from the medium viewport up (details before map when stacked).
+**Contact** is address, phone, email, Facebook, a static map image, and directions / request buttons. The details sit left of the map from the medium viewport up. The map comes first when the page stacks.
 
 **Start form** is the title band plus intro copy and the lead form. Trial is `/start/`, information is `/start/info/`, and birthday parties are `/start/birthday/`. The site is static, so those are separate pages rather than a query string.
 
 **Privacy** is a reading column.
 
-**Instructors** is a short intro, affiliation mark, and request button; Master Kim’s page keeps the instructor profile layout and credential list.
+**Instructors** is one page: Master Kim’s name and credential list beside his portrait, then the affiliation mark and a request button. The portrait sits on the right from the medium viewport up and comes first when the page stacks.
 
 Narrative inner pages (About and program detail pages) use the signal button for the primary action on that page (trial reserve, party reserve, or request information as appropriate).
 

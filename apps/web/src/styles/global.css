@@ -795,18 +795,28 @@ h3 {
   margin-top: var(--space-3);
 }
 
-.page-story__lead--copy-first .page-story__photo {
-  order: -1;
-}
-
 .page-story__photo {
   margin: 0;
+  order: -1;
 }
 
 .page-story__photo img {
   width: 100%;
   height: auto;
   border-radius: var(--radius-photo);
+}
+
+.page-story__photo--portrait img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+}
+
+@media (min-width: 720px) {
+  .page-story__photo--portrait {
+    justify-self: end;
+    width: min(100%, 24rem);
+  }
 }
 
 .page-story__copy {
@@ -836,12 +846,22 @@ h3 {
   margin-top: var(--space-3);
 }
 
+.page-story__credentials {
+  display: grid;
+  gap: var(--space-2);
+  margin: var(--space-5) 0 0;
+  padding: var(--space-4) 0 0;
+  list-style: none;
+  font-size: 1.125rem;
+  border-top: 3px solid var(--color-signal);
+}
+
 @media (min-width: 720px) {
   .page-story__lead {
     grid-template-columns: 1fr 1fr;
   }
 
-  .page-story__lead--copy-first .page-story__photo {
+  .page-story__photo {
     order: 0;
   }
 }
@@ -896,15 +916,9 @@ h3 {
   .contact-grid {
     grid-template-columns: 1fr 1fr;
   }
-}
 
-@media (max-width: 719px) {
   .contact-grid__map {
     order: 2;
-  }
-
-  .contact-grid__details {
-    order: 1;
   }
 }
 
@@ -1330,50 +1344,6 @@ h3 {
 @media (min-width: 1100px) {
   .home-facts {
     padding-block: var(--space-6);
-  }
-}
-
-/* —— Instructor profile (inner page) —— */
-
-.instructor-profile {
-  display: grid;
-  gap: var(--space-6);
-  align-items: start;
-}
-
-.instructor-profile__photo {
-  margin: 0;
-  overflow: hidden;
-  border-radius: var(--radius-photo);
-}
-
-.instructor-profile__photo img {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: center top;
-}
-
-.instructor-profile__content {
-  display: grid;
-  gap: var(--space-4);
-}
-
-.instructor-profile__credentials {
-  display: grid;
-  gap: var(--space-2);
-  margin: 0;
-  padding: var(--space-4) 0 0;
-  list-style: none;
-  font-size: 1.125rem;
-  border-top: 3px solid var(--color-signal);
-}
-
-@media (min-width: 720px) {
-  .instructor-profile {
-    grid-template-columns: minmax(16rem, 24rem) minmax(0, 1fr);
-    gap: var(--space-7);
-    align-items: start;
   }
 }
 
