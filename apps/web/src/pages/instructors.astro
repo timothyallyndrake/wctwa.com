@@ -1,7 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PageTitle from "../components/PageTitle.astro";
-import { site } from "../content/site";
 import { withBase } from "../lib/with-base";
 
 const credentials = [
@@ -43,16 +42,6 @@ const credentials = [
           </figure>
         </div>
         <div class="page-story__copy">
-          <div class="affiliation-mark">
-            <img
-              src={withBase(site.marks.foundation.src)}
-              alt={site.marks.foundation.alt}
-              width="72"
-              height="72"
-              loading="lazy"
-            />
-            <p>Affiliated with the United States Taekwondo Education Foundation.</p>
-          </div>
           <a class="button button--signal" href={withBase("/start/info/")}>Request information</a>
         </div>
       </article>

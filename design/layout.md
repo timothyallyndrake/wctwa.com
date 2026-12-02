@@ -50,7 +50,7 @@ Where a page has one photograph or the contact map, the words sit on the left an
 
 **Privacy** is a reading column.
 
-**Instructors** is one page: Master Kim’s name and credential list beside his portrait, then the affiliation mark and a request button. The portrait sits on the right from the medium viewport up and comes first when the page stacks.
+**Instructors** is one page: Master Kim’s name and credential list beside his portrait, then a request button. The foundation mark stays in the footer. The portrait sits on the right from the medium viewport up and comes first when the page stacks.
 
 Narrative inner pages (About and program detail pages) use the signal button for the primary action on that page (trial reserve, party reserve, or request information as appropriate).
 

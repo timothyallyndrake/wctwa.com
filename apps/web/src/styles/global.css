@@ -725,26 +725,6 @@ h3 {
   font-size: 0.8125rem;
 }
 
-.affiliation-mark {
-  display: flex;
-  align-items: center;
-  gap: var(--space-4);
-}
-
-.affiliation-mark img {
-  width: 4.25rem;
-  height: 4.25rem;
-  flex-shrink: 0;
-  object-fit: contain;
-}
-
-.affiliation-mark p {
-  margin: 0;
-  font-size: 0.875rem;
-  line-height: 1.4;
-  opacity: 0.9;
-}
-
 /* Shared inner pages */
 
 .page-title {
