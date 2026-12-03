@@ -853,6 +853,12 @@ h3 {
   gap: var(--space-6);
 }
 
+.programs-hub__intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
 .programs-hub__cta {
   display: flex;
 }

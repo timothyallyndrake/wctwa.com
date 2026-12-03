@@ -38,7 +38,7 @@ Where a page has one photograph or the contact map, the words sit on the left an
 
 **Program detail pages** (Kids, Tiny Tigers, Adults & Families) then continue in one reading column, with `Reserve a class` and a link to the schedule.
 
-**Programs hub** opens with a short introduction, then reuses the homepage’s three program cards (photo, title, blurb, “View program”) in a catalog layout, with a trial signal button below the grid. The hub blurbs are a little longer than the homepage cards.
+**Programs hub** opens with a short introduction across the content width. That block has no photograph, so it does not keep an empty image column. Below it, the page reuses the homepage’s three program cards (photo, title, blurb, “View program”) in a catalog layout, with a trial signal button below the grid. The hub blurbs are a little longer than the homepage cards.
 
 **Schedule** opens with hours beside a close-up of colored belts, then the weekly class table (horizontal scroll on narrow viewports), plus class-level notes and gear.
 
