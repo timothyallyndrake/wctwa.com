@@ -11,14 +11,26 @@ import { withBase } from "../lib/with-base";
   <PageTitle title="Birthday Parties" />
   <section class="page">
     <div class="wrap">
-      <div class="page-story__copy">
-        <section>
-          <h2 class="type-heading">A party at the school</h2>
-          <p class="type-body">
-            Ninety minutes at World Champion Taekwondo Washougal. Guests practice, play games, and break a
-            board.
-          </p>
-        </section>
+      <article class="page-story">
+        <div class="page-story__lead">
+          <section>
+            <h2 class="type-heading">A party at the school</h2>
+            <p class="type-body">
+              Ninety minutes at World Champion Taekwondo Washougal. Guests practice, play games, and break a
+              board.
+            </p>
+          </section>
+          <figure class="page-story__photo">
+            <img
+              src={withBase("/images/generated/birthday-parties.webp")}
+              alt="Students watch a classmate break a board during a party."
+              width="1280"
+              height="720"
+              loading="eager"
+            />
+          </figure>
+        </div>
+        <div class="page-story__copy">
         <section>
           <h2 class="type-heading">What is included</h2>
           <ul class="page-story__list">
@@ -30,7 +42,8 @@ import { withBase } from "../lib/with-base";
           </ul>
         </section>
         <a class="button button--signal" href={withBase("/start/birthday/")}>Reserve a party</a>
-      </div>
+        </div>
+      </article>
     </div>
   </section>
 </BaseLayout>

@@ -771,7 +771,8 @@ h3 {
 }
 
 .page-story__lead .type-heading + .type-body,
-.page-story__lead .type-body + .type-body {
+.page-story__lead .type-body + .type-body,
+.page-story__lead .type-body + .page-story__list {
   margin-top: var(--space-3);
 }
 

@@ -2,6 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PageTitle from "../components/PageTitle.astro";
 import { site } from "../content/site";
+import { withBase } from "../lib/with-base";
 ---
 
 <BaseLayout
@@ -11,15 +12,27 @@ import { site } from "../content/site";
   <PageTitle title="Privacy Policy" />
   <section class="page">
     <div class="wrap">
-      <div class="page-story__copy">
-        <section>
-          <h2 class="type-heading">Information we collect</h2>
-          <p class="type-body">
-            When you contact the school or submit a form, we may collect your name, email, phone number,
-            and message. The site may also receive standard technical data, such as IP address and browser
-            type.
-          </p>
-        </section>
+      <article class="page-story">
+        <div class="page-story__lead">
+          <section>
+            <h2 class="type-heading">Information we collect</h2>
+            <p class="type-body">
+              When you contact the school or submit a form, we may collect your name, email, phone number,
+              and message. The site may also receive standard technical data, such as IP address and browser
+              type.
+            </p>
+          </section>
+          <figure class="page-story__photo">
+            <img
+              src={withBase("/images/generated/privacy-conversation.webp")}
+              alt="An instructor talks with a parent while class continues."
+              width="1280"
+              height="720"
+              loading="eager"
+            />
+          </figure>
+        </div>
+        <div class="page-story__copy">
         <section>
           <h2 class="type-heading">How we use it</h2>
           <p class="type-body">
@@ -38,7 +51,8 @@ import { site } from "../content/site";
             Questions: <a href={`mailto:${site.email}`}>{site.email}</a>
           </p>
         </section>
-      </div>
+        </div>
+      </article>
     </div>
   </section>
 </BaseLayout>

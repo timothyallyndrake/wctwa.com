@@ -20,15 +20,23 @@ import { withBase } from "../lib/with-base";
   <PageTitle title="Schedule" />
   <section class="page">
     <div class="wrap schedule-page">
-      <div class="page-story__copy">
-        <p class="type-body">Effective {scheduleEffective}.</p>
-
+      <div class="page-story__lead">
         <section>
           <h2 class="type-heading">Hours</h2>
+          <p class="type-body">Effective {scheduleEffective}.</p>
           <ul class="page-story__list">
             {officeHours.map((line) => <li>{line}</li>)}
           </ul>
         </section>
+        <figure class="page-story__photo">
+          <img
+            src={withBase("/images/generated/schedule-class.webp")}
+            alt="Students line up for class."
+            width="1280"
+            height="720"
+            loading="eager"
+          />
+        </figure>
       </div>
 
       <div class="schedule-table-wrap">

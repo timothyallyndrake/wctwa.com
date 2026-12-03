@@ -2,6 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PageTitle from "./PageTitle.astro";
 import { site } from "../content/site";
+import { withBase } from "../lib/with-base";
 
 interface Props {
   intent: "trial" | "info" | "birthday";
@@ -21,6 +22,21 @@ const intro = {
   birthday: "Parties are 90 minutes and $200 at the Washougal school. Tell us the date you have in mind.",
 } as const;
 
+const photos = {
+  trial: {
+    src: "/images/generated/start-trial.webp",
+    alt: "An instructor helps a new student tie a white belt.",
+  },
+  info: {
+    src: "/images/generated/start-info.webp",
+    alt: "A parent and child talk with an instructor.",
+  },
+  birthday: {
+    src: "/images/generated/start-birthday.webp",
+    alt: "A parent and child stand with an instructor beside breaking boards.",
+  },
+} as const;
+
 const apiUrl = import.meta.env.PUBLIC_API_URL ?? "";
 ---
 
@@ -28,7 +44,8 @@ const apiUrl = import.meta.env.PUBLIC_API_URL ?? "";
   <PageTitle title={headings[intent]} />
   <section class="page">
     <div class="wrap">
-      <div class="page-story__copy">
+      <div class="page-story__lead">
+        <div class="page-story__copy">
         <p class="type-body">{intro[intent]}</p>
 
         <form id="lead-form" class="lead-form">
@@ -57,6 +74,16 @@ const apiUrl = import.meta.env.PUBLIC_API_URL ?? "";
           <button class="button button--signal" type="submit">Send</button>
           <p id="lead-status" class="muted" role="status" aria-live="polite"></p>
         </form>
+        </div>
+        <figure class="page-story__photo">
+          <img
+            src={withBase(photos[intent].src)}
+            alt={photos[intent].alt}
+            width="1280"
+            height="720"
+            loading="eager"
+          />
+        </figure>
       </div>
     </div>
   </section>
