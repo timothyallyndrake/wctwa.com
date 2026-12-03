@@ -11,7 +11,8 @@ import { withBase } from "../lib/with-base";
 >
   <PageTitle title="Member sign in" />
   <section class="page">
-    <div class="wrap" style="max-width:40rem;">
+    <div class="wrap">
+      <div class="page-story__lead">
       <div class="coming-soon-panel">
         <p class="eyebrow">{comingSoon.eyebrow}</p>
         <p class="muted" style="margin:0;font-size:1.05rem;">
@@ -46,7 +47,7 @@ import { withBase } from "../lib/with-base";
           </button>
           <p id="members-coming-soon-note" class="muted" style="margin:0.9rem 0 0;font-size:0.92rem;">
             Want early access updates?{" "}
-            <a href={withBase("/start/?intent=info")} style="color:#fff;text-decoration:underline;">
+            <a href={withBase("/start/info/")} style="color:#fff;text-decoration:underline;">
               Request information
             </a>
             {" "}or call{" "}
@@ -55,6 +56,16 @@ import { withBase } from "../lib/with-base";
             </a>.
           </p>
         </form>
+      </div>
+      <figure class="page-story__photo">
+        <img
+          src={withBase("/images/generated/members-arrival.webp")}
+          alt="A white uniform and orange belt at the school door."
+          width="1280"
+          height="720"
+          loading="eager"
+        />
+      </figure>
       </div>
 
       <ul class="feature-grid" style="margin-top:1.5rem;">
