@@ -7,7 +7,8 @@ const programs = [
   {
     href: withBase("/programs/tiny-tigers-martial-arts/"),
     title: "Tiny Tigers",
-    blurb: "Energetic classes for children under 6 — respect, kindness, and fun on the mat.",
+    blurb:
+      "For children under 6. Class is energetic and kind — respect, manners, listening, and the start of friendships.",
     image: withBase("/images/enhanced/home-tiny-tigers-martial-arts.webp"),
     width: 2048,
     height: 1263,
@@ -16,7 +17,8 @@ const programs = [
   {
     href: withBase("/programs/kids-martial-arts/"),
     title: "Kids",
-    blurb: "Confidence, discipline, and leadership — at each child’s pace.",
+    blurb:
+      "Confidence, discipline, and self-control, at each child’s pace. Different ages and fitness levels train in a family atmosphere.",
     image: withBase("/images/enhanced/home-kids-martial-arts.webp"),
     width: 1536,
     height: 952,
@@ -25,7 +27,8 @@ const programs = [
   {
     href: withBase("/programs/adults-and-families-martial-arts/"),
     title: "Adults & Families",
-    blurb: "Fitness, self-defense, and classes families can train in together.",
+    blurb:
+      "Fitness, self-defense, and time on the mat together. Start as a beginner and keep going toward black belt.",
     image: withBase("/images/enhanced/home-adult-and-family-martial-arts.webp"),
     width: 2560,
     height: 1431,
@@ -41,9 +44,20 @@ const programs = [
   <PageTitle title="Programs" />
   <section class="page">
     <div class="wrap programs-hub">
-      <p class="type-body">
-        Three programs at the Washougal school — young children, kids, and adults and families.
-      </p>
+      <div class="page-story__copy">
+        <h2 class="type-heading">Classes for the people who train here</h2>
+        <p class="type-body">
+          World Champion Taekwondo Washougal teaches children and adults in the same school. Tiny Tigers
+          is for children under 6. Kids classes are for older children. Adults & Families is for adults,
+          and for parents and children who want the same mat.
+        </p>
+        <p class="type-body">
+          What they share is a clean, familiar room and instructors who stay with you while you learn.
+          You can start as a beginner. Pick the program that fits, then reserve a class or check the
+          schedule.
+        </p>
+        <a class="text-link" href={withBase("/schedule/")}>See the schedule</a>
+      </div>
       <div class="program-grid">
         {
           programs.map((program) => (
