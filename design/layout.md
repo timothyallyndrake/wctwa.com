@@ -40,17 +40,17 @@ Where a page has one photograph or the contact map, the words sit on the left an
 
 **Programs hub** reuses the homepage’s three program cards (photo, title, blurb, “View program”) in a catalog layout, with a trial signal button below the grid.
 
-**Schedule** opens with hours beside a class photograph, then the weekly class table (horizontal scroll on narrow viewports), plus class-level notes and gear.
+**Schedule** opens with hours beside a close-up of colored belts, then the weekly class table (horizontal scroll on narrow viewports), plus class-level notes and gear.
 
-**Birthday parties** open with the offer beside a photograph of a board break at the school. The stock collage is not used.
+**Birthday parties** open with the offer beside a close-up of a board break. The stock collage is not used. No face is in the frame.
 
 **Contact** is address, phone, email, Facebook, a static map image, and directions / request buttons. The details sit left of the map from the medium viewport up. The map comes first when the page stacks.
 
 **Start form** is the title band, intro copy, and the lead form beside a photograph. Trial is `/start/`, information is `/start/info/`, and birthday parties are `/start/birthday/`. The site is static, so those are separate pages rather than a query string.
 
-**Privacy** opens with the collection notice beside a photograph of an instructor talking with a parent. The rest of the policy stays in one reading column.
+**Privacy** opens with the collection notice beside a close-up of a gold uniform and a parent’s hands. The rest of the policy stays in one reading column.
 
-**Member sign-in** places the coming-soon panel beside a photograph of a parent and student arriving. **Page not found** uses the same arrangement, with links back to Home and Start here.
+**Member sign-in** places the coming-soon panel beside a close-up of a white uniform at the door. **Page not found** uses the same arrangement, with a close-up of a uniform and belt, and links back to Home and Start here. Generated photographs on these pages are tight crops with no faces. Where a master appears, the uniform is the gold dobok with a black collar, black pants, and a black belt.
 
 **Instructors** is one page: Master Kim’s name and credential list beside his portrait, then a request button. The foundation mark stays in the footer. The portrait sits on the right from the medium viewport up and comes first when the page stacks.
 
